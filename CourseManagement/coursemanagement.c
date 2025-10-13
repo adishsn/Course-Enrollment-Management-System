@@ -190,13 +190,13 @@ int main() {
         switch (choice) {
             case 1:
                 printf("Enter course name: ");
-                scanf(" %[^\n]", courseName);
+                scanf(" %s", courseName);
                 courseList = addCourse(courseList, courseName);
                 break;
 
             case 2:
                 printf("Enter course name: ");
-                scanf(" %[^\n]", courseName);
+                scanf(" %s]", courseName);
                 {
                     Course* c = findCourse(courseList, courseName);
                     if (c == NULL) { printf("Course not found.\n"); break; }
@@ -208,7 +208,7 @@ int main() {
 
             case 3:
                 printf("Enter course name: ");
-                scanf(" %[^\n]", courseName);
+                scanf(" %s", courseName);
                 {
                     Course* c = findCourse(courseList, courseName);
                     if (c == NULL) { printf("Course not found.\n"); break; }
@@ -219,7 +219,7 @@ int main() {
 
             case 4:
                 printf("Enter course name: ");
-                scanf(" %[^\n]", courseName);
+                scanf(" %s", courseName);
                 {
                     Course* c = findCourse(courseList, courseName);
                     if (c == NULL) { printf("Course not found.\n"); break; }
@@ -230,7 +230,7 @@ int main() {
 
             case 5:
                 printf("Enter course name: ");
-                scanf(" %[^\n]", courseName);
+                scanf(" %s", courseName);
                 {
                     Course* c = findCourse(courseList, courseName);
                     if (c == NULL) { printf("Course not found.\n"); break; }
@@ -240,7 +240,7 @@ int main() {
 
             case 6:
                 printf("Enter course name: ");
-                scanf(" %[^\n]", courseName);
+                scanf(" %s", courseName);
                 {
                     Course* c = findCourse(courseList, courseName);
                     if (c == NULL) { printf("Course not found.\n"); break; }
@@ -250,7 +250,7 @@ int main() {
 
             case 7:
                 printf("Enter course name: ");
-                scanf(" %[^\n]", courseName);
+                scanf(" %s", courseName);
                 {
                     Course* c = findCourse(courseList, courseName);
                     if (c == NULL) { printf("Course not found.\n"); break; }
@@ -263,7 +263,7 @@ int main() {
 
             case 8:
                 printf("Enter course name: ");
-                scanf(" %[^\n]", courseName);
+                scanf(" %s", courseName);
                 {
                     Course* c = findCourse(courseList, courseName);
                     if (c == NULL) { printf("Course not found.\n"); break; }
